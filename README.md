@@ -5,7 +5,7 @@ Minecraft Java Edition 26.3 / Fabric 向けの、ワールド内でオリジナ�
 ## 導入方法
 
 1. Minecraft Java Edition 26.3用のFabric LoaderとFabric APIをインストールします。Java 25以上が必要です。
-2. GitHub Releasesから `senbutsu-sousei-1.2.1+mc26.3.jar` をダウンロードします。
+2. GitHub Releasesから `senbutsu-sousei-x.x.x+mcxx.x.jar` をダウンロードします。
 3. 使用するゲームプロファイルの `mods` フォルダーにJARを入れ、Fabricプロファイルで起動します。
 4. ワールドで「千物創生作業台」を使います。
 
