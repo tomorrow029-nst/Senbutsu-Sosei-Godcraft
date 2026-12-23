@@ -48,13 +48,7 @@ Minecraft Java Edition 26.3 / Fabric 向けの、ワールド内でオリジナ�
 
 ## 開発・ビルド
 
-Java 25を用意し、Windowsでは次を実行します。
-
-```powershell
-.\gradlew.bat build
-```
-
-成果物は `build/libs` に生成されます。
+リリースノートは [CHANGELOG.md](CHANGELOG.md) をご覧ください。
 
 ## クレジット
 
